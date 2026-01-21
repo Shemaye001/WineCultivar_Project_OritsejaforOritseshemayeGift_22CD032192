@@ -1,0 +1,6 @@
+Name: Oritsejafor Oritseshemaye Gift
+Matric Number: 22CD032192
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: 
+GitHub repository link: 
